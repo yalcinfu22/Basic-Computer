@@ -31,8 +31,7 @@ Before running them:
 
 1. Install a Vivado version that provides these simulation tools.
 2. Update the first line of each script to your local `settings64.bat` path.
-3. In each script, correct the directory-change line to `cd "%folder%"`; the checked-in line is missing its closing quote.
-4. Run from the repository root so the relative source paths and `RAM.mem` resolve correctly.
+3. Run from the repository root so the relative source paths and `RAM.mem` resolve correctly.
 
 | Command | Simulations |
 |---|---|

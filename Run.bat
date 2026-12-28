@@ -3,7 +3,7 @@ call C:\Xilinx\Vivado\2017.4\settings64.bat
 set folder=Simulation_Files
 mkdir %folder%
 copy "RAM.mem" "%folder%/RAM.mem"
-cd "%folder%
+cd "%folder%"
 
 ::CPU System Simulation
 call xvlog ../Register16bit.v  
